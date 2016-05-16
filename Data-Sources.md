@@ -1,4 +1,4 @@
-Atlas now provides the ability to review descriptive statistics about an OMOP CDM. This functionalit was originally built by as part of the [Achilles working group](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:software:achilles). 
+Atlas now provides the ability to review descriptive statistics about an OMOP CDM. This functionality was originally built by as part of the [Achilles working group](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:software:achilles). 
 
 ## Prerequisite Setup
 
