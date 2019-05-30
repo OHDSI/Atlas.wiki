@@ -1,14 +1,21 @@
-## Atlas
+**Setup**
+* [[Atlas Setup Guide]]
 
-* [Home](https://github.com/OHDSI/Atlas/wiki)
-* [Installation & Setup](https://github.com/OHDSI/Atlas/wiki/Installation-&-Setup)
+**Tutorials**
+* [[Data Sources]]
+* [[Vocabulary Search]]
+* [[Concept Sets]]
+* [[Cohort Definitions]]
+* [[Characterizations]]
+* [[Cohort Pathways]]
+* [[Incidence Rates]]
+* [[Profiles]]
+* [[Estimation]]
+* [[Prediction]]
+* [[Jobs]]
+* [[Configuration]]
+* [[Feedback]]
 
-### User Guide
+**Contributing**
+* [[How to Contribute]]
 
-* [Data Sources](https://github.com/OHDSI/Atlas/wiki/Data-Sources)
-* [Vocabulary](https://github.com/OHDSI/Atlas/wiki/Vocabulary)
-* [Concept Sets](https://github.com/OHDSI/Atlas/wiki/Concept-Sets)
-* [Cohorts](https://github.com/OHDSI/Atlas/wiki/Cohorts)
-* [Jobs](https://github.com/OHDSI/Atlas/wiki/Jobs)
-* [Configuration](https://github.com/OHDSI/Atlas/wiki/Configuration)
-* [Feedback](https://github.com/OHDSI/Atlas/wiki/Feedback)

@@ -1,9 +1,39 @@
-Atlas now provides the ability to review descriptive statistics about an OMOP CDM. This functionality was originally built by as part of the [Achilles working group](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:software:achilles). 
+# Data Sources
+
+Data sources provides the capability review descriptive, standardized reporting for each of the data sources that you have configured within your Atlas platform. 
 
 ## Prerequisite Setup
 
-You must install Achilles in order to use this feature in Atlas. See the [installation and setup guide](https://github.com/OHDSI/Atlas/wiki/Installation-&-Setup#cdm-statistics-achilles) for more details.
+You must run Achilles in order to use this feature in Atlas. See the [getting started guide for Achilles](https://github.com/OHDSI/Achilles#getting-started) for more details.
 
-## Navigating Reports
+## Tutorial Videos
 
-In the top right of the data sources page you will find two drop downs: Data Sources and Reports. The data sources pull down will contain the list of data sources that were configured when setting up [installation and setup guide](https://github.com/OHDSI/Atlas/wiki/Installation-&-Setup#cdm-statistics-achilles). The reports section will contain the list of available reports.
+The following video tutorials provide an overview of some of the data source reports available in ATLAS.
+
+### Dashboard
+
+<a href="https://youtu.be/Cueuvq0-xXc" target="_blank"><img src="https://img.youtube.com/vi/Cueuvq0-xXc/0.jpg" alt="ATLAS Tutorial: Data Sources - Dashboard" width="240" height="180"/></a>
+
+### Data Density
+
+<a href="https://youtu.be/8amxu-5hUoY" target="_blank"><img src="https://img.youtube.com/vi/8amxu-5hUoY/0.jpg" alt="ATLAS Tutorial: Data Sources - Data Density" width="240" height="180"/></a>
+
+### Person
+
+<a href="https://youtu.be/qJcva2a5U80" target="_blank"><img src="https://img.youtube.com/vi/qJcva2a5U80/0.jpg" alt="ATLAS Tutorial: Data Sources - Person" width="240" height="180"/></a>
+
+### Visit
+
+<a href="https://youtu.be/arFCClkzacA" target="_blank"><img src="https://img.youtube.com/vi/arFCClkzacA/0.jpg" alt="ATLAS Tutorial: Data Sources - Visit" width="240" height="180" /></a>
+
+### Condition Occurrence
+
+<a href="https://youtu.be/24QZzHA35Cc" target="_blank"><img src="https://img.youtube.com/vi/24QZzHA35Cc/0.jpg" alt="ATLAS Tutorial: Data Sources - Condition Occurrence" width="240" height="180"/></a>
+
+### Procedure
+
+<a href="https://youtu.be/dZqOYV6vFWc" target="_blank"><img src="https://img.youtube.com/vi/dZqOYV6vFWc/0.jpg" alt="ATLAS Tutorial: Data Sources - Procedure" width="240" height="180"/></a>
+
+### Drug Exposure
+
+<a href="https://youtu.be/u5zOHIt-tvQ" target="_blank"><img src="https://img.youtube.com/vi/u5zOHIt-tvQ/0.jpg" alt="ATLAS Tutorial: Data Sources - Drug Exposure" width="240" height="180"/></a>

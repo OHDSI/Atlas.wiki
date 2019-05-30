@@ -1,16 +1,30 @@
-**ATLAS** is a unified web interface that integrates features from various OHDSI applications into a single cohesive experience.
+# ATLAS
+ATLAS is a free, publicly available web-based, open-source software application developed by the OHDSI community to support the design and execution of observational analyses to generate real world evidence from patient level observational data. Atlas is an open science analytics platform that can be installed locally within your institution to perform analyses across one or more observational databases which have been standardized to the [OMOP Common Data Model V5](https://github.com/OHDSI/CommonDataModel) and can facilitate exchange of analysis designs with any other organizations across the OHDSI community who have adopted the
+same open science community standards and tools.
+
+For an overview of ATLAS, please checkout the following video:
+
+<a href="https://youtu.be/dr9FhEkf04o" target="_blank"><img src="https://img.youtube.com/vi/dr9FhEkf04o/0.jpg" alt="ATLAS Tutorial: Overview of ATLAS" width="240" height="180"/></a>
 
 
 ## Setup & Configuration
 
-* [Installation & Setup](https://github.com/OHDSI/Atlas/wiki/Installation-&-Setup)
+**Please note:** [Google Chrome](https://www.google.com/chrome/) (v63 or higher) is the recommended browser for ATLAS.
 
-## User Guide
+  * [[ATLAS Setup Guide]]
 
-* [Data Sources](https://github.com/OHDSI/Atlas/wiki/Data-Sources)
-* [Vocabulary](https://github.com/OHDSI/Atlas/wiki/Vocabulary)
-* [Concept Sets](https://github.com/OHDSI/Atlas/wiki/Concept-Sets)
-* [Cohorts](https://github.com/OHDSI/Atlas/wiki/Cohorts)
-* [Jobs](https://github.com/OHDSI/Atlas/wiki/Jobs)
-* [Configuration](https://github.com/OHDSI/Atlas/wiki/Configuration)
-* [Feedback](https://github.com/OHDSI/Atlas/wiki/Feedback)
+## Tutorials
+
+  * [[Data Sources]]
+  * [[Vocabulary Search]]
+  * [[Concept Sets]]
+  * [[Cohort Definitions]]
+  * [[Characterizations]]
+  * [[Cohort Pathways]]
+  * [[Incidence Rates]]
+  * [[Profiles]]
+  * [[Estimation]]
+  * [[Prediction]]
+  * [[Jobs]]
+  * [[Configuration]]
+  * [[Feedback]]
