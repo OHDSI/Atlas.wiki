@@ -56,6 +56,13 @@ Once this is complete, you should now be able to navigate to ATLAS from Google C
   http://<your_webserver>/atlas
 ```
 
+### (Optional) Shutting off the ability of users to grant READ/WRITE permissions to other users for their artifacts
+
+As of 2.14, there is an *optional* enhancement that allows read permission to be restricted so that only users with read access to a given artifact can view them. More information can be found on the [WebAPI Wiki](https://github.com/OHDSI/WebAPI/wiki/Read-restricted-Configuration). There is no configuration change required in Atlas for this feature to work if an organization has enabled it in the WebAPI. 
+   - Note the default behavior Atlas >= 2.14 is to allow users to grant other users READ/WRITE access to artifacts that they own and have WRITE access to using the grant permission feature in Atlas (the lock icon that appears when a user opens a given artifact).
+       - The organization may not want users to have this ability. If so, the organization *may* shut this feature off in Atlas config-local.js by adding the line ```configLocal.enablePermissionManagement = false;```
+          - This could be done even if the WebAPI is not configured to restrict read access.
+
 ## Troubleshooting
 
 If you are having trouble loading ATLAS, we recommend the following troubleshooting steps:
