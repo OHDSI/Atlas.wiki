@@ -10,22 +10,14 @@ The first prerequisite for ATLAS is to [Install the OHDSI WebAPI](https://github
 ### Achilles
 To use the [[Data Sources]] feature within ATLAS you must first [setup and execute ACHILLES](https://github.com/OHDSI/Achilles#getting-started) in your environment. Once you have successfully generated summary statistics, you are ready to configure ATLAS to use this information.
 
-### NodeJS
-
-ATLAS requires the use of Node Package Manager (npm) to obtain all of the JavaScript dependencies for the application. Please ensure that you have downloaded [NodeJS](https://nodejs.org/en/download/) which includes the npm utility which will be used during the ATLAS installation.
-
 ## ATLAS Installation
 
 The following sections will detail how to download and ready the ATLAS code base and to configure it for your environment.
 
 ### Code Deployment
-Download the [latest release of ATLAS](https://github.com/OHDSI/Atlas/releases/latest). From the root of the ATLAS folder, run the following command:
+Download the [latest release of ATLAS](https://github.com/OHDSI/Atlas/releases/latest) and extract it.
 
-```
-C:\Git\OHDSI\Atlas> npm run build
-```
-
-Then copy all of the files from the Atlas repository to your web server including the `node_modules` folder (this is required to resolve all JavaScript dependencies). Set up your webserver such that the application will be reachable via a URL such as: 
+Then copy all of the files from the extracted folder to your web server including the `node_modules` folder (this is required to resolve all JavaScript dependencies). Set up your webserver such that the application will be reachable via a URL such as: 
 
 ```
   http://<your_webserver>/atlas
