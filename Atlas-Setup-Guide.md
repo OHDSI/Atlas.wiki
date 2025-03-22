@@ -63,3 +63,10 @@ If you are having trouble loading ATLAS, we recommend the following troubleshoot
 - Ensure that you can reach the OHDSI WebAPI by navigating to: `http://<your_webserver>/WebAPI/source/sources`. If you are unable to reach this endpoint, ATLAS will be unable to function properly. Additionally, if this endpoint returns an empty array, this indicates that there are no sources configured which will also prevent ATLAS from functioning.
 - If there are other issues, please capture as much information as possible using the Google Chrome developer console and post them to the [OHDSI Forums](http://forums.ohdsi.org/c/developers) or [create an issue here on GitHub](https://github.com/OHDSI/Atlas/issues).
 
+### Development
+
+If you are developing Atlas and are starting from a fresh clone, you will need node.js installed so you can run the following from inside of the project's base folder:
+
+``` npm run build```
+
+This creates a number of node-containing folders needed for the web app to run. 
